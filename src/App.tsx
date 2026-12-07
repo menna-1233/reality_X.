@@ -11,7 +11,7 @@ import { ReportPage } from "./pages/ReportPage";
 function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           {/* Public — no login needed to report or browse the feed */}
           <Route path="/" element={<ReportPage />} />
